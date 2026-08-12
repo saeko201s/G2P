@@ -51,7 +51,7 @@ npm run preview
 |---|---|
 | `appStoreUrl` | رابط التطبيق في App Store. ما دام `'#'` يظهر على الزر شارة «قريباً» |
 | `playStoreUrl` | رابط التطبيق في Google Play |
-| `url` | النطاق الفعلي للموقع (يُستخدم في sitemap و Open Graph) |
+| `url` | نطاق الموقع (يُستخدم في sitemap و Open Graph). حالياً `https://g2-p.vercel.app` |
 | `lastUpdated` | تاريخ آخر تحديث للسياسات، يظهر أعلى كل وثيقة |
 
 قنوات التواصل (واتساب، تيليغرام، إنستغرام) في مصفوفة `CHANNELS` بنفس الملف، وتظهر تلقائياً
@@ -60,13 +60,16 @@ npm run preview
 
 ## الروابط التي تحتاجها في لوحة المتجرين
 
-بعد النشر، ضع هذه الروابط في صفحة التطبيق:
+انسخها كما هي إلى App Store Connect و Google Play Console:
 
-- **Privacy Policy** (إلزامي في المتجرين): `https://نطاقك/privacy/`
-- **Terms of Use / EULA**: `https://نطاقك/terms/`
-- **Account Deletion URL** (إلزامي في Google Play): `https://نطاقك/delete-account/`
-- **Support URL** (إلزامي في App Store): `https://نطاقك/support/`
-- **Marketing URL** (اختياري): `https://نطاقك/`
+- **Privacy Policy** (إلزامي في المتجرين): <https://g2-p.vercel.app/privacy/>
+- **Terms of Use / EULA**: <https://g2-p.vercel.app/terms/>
+- **Account Deletion URL** (إلزامي في Google Play): <https://g2-p.vercel.app/delete-account/>
+- **Support URL** (إلزامي في App Store): <https://g2-p.vercel.app/support/>
+- **Marketing URL** (اختياري): <https://g2-p.vercel.app/>
+
+نطاق `vercel.app` الفرعي مقبول عند المتجرين: كلاهما يشترط رابطاً عاماً يفتح فعلاً، لا نطاقاً
+مملوكاً. بدّل `url` في `lib/site.js` و `website_url` في `app_config` إذا اشتريت نطاقاً لاحقاً.
 
 ## بنية المشروع
 

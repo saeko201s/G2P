@@ -1,4 +1,4 @@
 User-Agent: *
 Allow: /
 
-Sitemap: https://g2p.iq/sitemap.xml
+Sitemap: https://g2-p.vercel.app/sitemap.xml
